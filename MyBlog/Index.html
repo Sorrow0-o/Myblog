@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./styles/common.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div id="top"></div>
+  
+    <input type="checkbox" id="menu-toggle" />
+
+    <label for="menu-toggle" class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <div class="mobile-menu">
+      <label for="menu-toggle" class="close-menu">×</label>
+      <nav>
+        <ul>
+          <li>
+            <label for="menu-toggle">
+              <a href="../Index.html">Home</a>
+            </label>
+          </li>
+          <li>
+            <label for="menu-toggle">
+              <a href="../templetes/about.html">About</a>
+            </label>
+          </li>
+          <li>
+            <label for="menu-toggle">
+              <a href="../templetes/myblog.html">My Blog</a>
+            </label>
+          </li>
+          <li>
+            <label for="menu-toggle">
+              <a href="#foot">Contact</a>
+            </label>
+          </li>
+        </ul>
+      </nav>
+      <div class="mobile-icons">
+        <a href="https://www.facebook.com/"
+          ><i class="fa-brands fa-facebook-f"></i
+        ></a>
+        <a href="https://www.instagram.com/"
+          ><i class="fa-brands fa-instagram"></i
+        ></a>
+        <a href="https://x.com/"><i class="fa-brands fa-twitter"></i></a>
+        <a href="https://www.pinterest.com/"
+          ><i class="fa-brands fa-pinterest-p"></i
+        ></a>
+      </div>
+    </div>
+
+    <header id="#head">
+      <div class="ip">
+        <h3>EVERYTHING IS PERSONAL. INCLUDING THIS BLOG.</h3>
+        <a href="../Index.html"><h1>Train of Thought</h1></a>
+      </div>
+
+      <div class="diwn">
+        <nav>
+          <ul>
+            <li><a href="./Index.html">Home</a></li>
+            <li><a href="./templetes/about.html">About</a></li>
+            <li><a href="./templetes/myblog.html">My Blog</a></li>
+            <li><a href="#foot">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="links">
+          <div class="search">
+            <a href="./templetes/search.html"
+              ><i class="fa-solid fa-magnifying-glass"></i
+            ></a>
+          </div>
+
+          <div class="icons">
+            <a href="#"></a>
+            <a href="https://www.facebook.com/"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a href="https://www.instagram.com/"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a href="https://x.com/"><i class="fa-brands fa-twitter"></i></a>
+            <a href="https://www.pinterest.com/"
+              ><i class="fa-brands fa-pinterest-p"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="featured-section">
+        <div class="featured-label">FEATURED POST</div>
+        <a
+          href="./templetes/Tokyo.html"
+          class="featured-post"
+          style="text-decoration: none; color: inherit; display: flex"
+        >
+          <img
+            src="./Photos/tokyo.avif"
+            alt="Featured"
+            class="featured-image"
+          />
+          <div class="featured-content">
+            <div class="featured-meta">
+              <span>Admin</span>
+              <span>Mar 23, 2023 · 2 min read</span>
+            </div>
+            <h2 class="featured-title">
+              Back to Fiction: What I'm Reading This Summer
+            </h2>
+            <p class="featured-excerpt">
+              Create a blog post subtitle that summarizes your post in a few
+              short, punchy sentences and entices your audience to continue
+              reading...
+            </p>
+          </div>
+        </a>
+      </section>
+
+      <section class="newsletter-section">
+        <h2 class="newsletter-title">Never Miss a New Post.</h2>
+        <form class="newsletter-form">
+          <input
+            type="email"
+            placeholder="Enter your email *"
+            class="newsletter-input"
+            required
+          />
+          <label class="newsletter-checkbox">
+            <input type="checkbox" required />
+            <span>Yes, subscribe me to your newsletter. *</span>
+          </label>
+          <button type="submit" class="newsletter-submit">Subscribe</button>
+        </form>
+      </section>
+
+      <div
+        style="
+          max-width: 1400px;
+          margin: 0 auto 60px;
+          height: 1px;
+          background: #000;
+          border: none;
+        "
+      ></div>
+
+      <div class="blog-grid">
+        <div class="left-column">
+          <h3 class="column-title">TRAIN OF THOUGHT</h3>
+          <div class="posts-list">
+            <a href="./templetes/Tokyo.html" class="post-card">
+              <img
+                src="./Photos/tokyo.avif"
+                alt="Tokyo Ramen"
+                class="post-image"
+              />
+              <div class="post-meta">Mar 23, 2023 · 1 min read</div>
+              <h3 class="post-title">
+                Do Not Leave Tokyo Before Eating This Ramen
+              </h3>
+              <p class="post-excerpt">
+                Create a blog post subtitle that summarizes your post in a few
+                short, punchy sentences and...
+              </p>
+              <div class="post-stats">
+                <span class="post-stat">0 views</span>
+                <span class="post-stat">0 comments</span>
+                <span class="post-stat like-count"
+                  >14 <i class="fa-solid fa-heart"></i
+                ></span>
+              </div>
+            </a>
+
+            <a href="./templetes/Tokyo.html" class="post-card">
+              <img src="./Photos/songs.avif" alt="Music" class="post-image" />
+              <div class="post-meta">Mar 23, 2023 · 1 min read</div>
+              <h3 class="post-title">5 Songs That Make Me REALLY Happy</h3>
+              <p class="post-excerpt">
+                Create a blog post subtitle that summarizes your post in a few
+                short, punchy sentences and...
+              </p>
+              <div class="post-stats">
+                <span class="post-stat">0 views</span>
+                <span class="post-stat">0 comments</span>
+                <span class="post-stat like-count"
+                  >6 <i class="fa-solid fa-heart"></i
+                ></span>
+              </div>
+            </a>
+
+            <a href="./templetes/Tokyo.html" class="post-card">
+              <img
+                src="./Photos/amsterdam.avif"
+                alt="Amsterdam"
+                class="post-image"
+              />
+              <div class="post-meta">Mar 23, 2023 · 2 min read</div>
+              <h3 class="post-title">
+                Amsterdam 101: Redefining The French Fries
+              </h3>
+              <p class="post-excerpt">
+                Create a blog post subtitle that summarizes your post in a few
+                short, punchy sentences and...
+              </p>
+              <div class="post-stats">
+                <span class="post-stat">0 views</span>
+                <span class="post-stat">0 comments</span>
+                <span class="post-stat like-count"
+                  >6 <i class="fa-solid fa-heart"></i
+                ></span>
+              </div>
+            </a>
+
+            <a href="./templetes/Tokyo.html" class="post-card">
+              <img src="./Photos/turkey.avif" alt="Turkey" class="post-image" />
+              <div class="post-meta">Mar 23, 2023 · 1 min read</div>
+              <h3 class="post-title">
+                Turkey: Unique Festivals You Must Visit
+              </h3>
+              <p class="post-excerpt">
+                Create a blog post subtitle that summarizes your post in a few
+                short, punchy sentences and...
+              </p>
+              <div class="post-stats">
+                <span class="post-stat">0 views</span>
+                <span class="post-stat">0 comments</span>
+                <span class="post-stat like-count"
+                  >3 <i class="fa-solid fa-heart"></i
+                ></span>
+              </div>
+            </a>
+
+            <a href="./templetes/Tokyo.html" class="post-card">
+              <img src="./Photos/paris.avif" alt="Paris" class="post-image" />
+              <div class="post-meta">Mar 23, 2023 · 1 min read</div>
+              <h3 class="post-title">
+                Paris: Secrets Only The Locals Can Tell You
+              </h3>
+              <p class="post-excerpt">
+                Create a blog post subtitle that summarizes your post in a few
+                short, punchy sentences and...
+              </p>
+              <div class="post-stats">
+                <span class="post-stat">0 views</span>
+                <span class="post-stat">0 comments</span>
+                <span class="post-stat like-count"
+                  >6 <i class="fa-solid fa-heart"></i
+                ></span>
+              </div>
+            </a>
+
+            <a href="./templetes/Tokyo.html" class="post-card">
+              <img src="./Photos/summer.avif" alt="Summer" class="post-image" />
+              <div class="post-meta">Mar 23, 2023 · 2 min read</div>
+              <h3 class="post-title">
+                Back to Fiction: What I'm Reading This Summer
+              </h3>
+              <p class="post-excerpt">
+                Create a blog post subtitle that summarizes your post in a few
+                short, punchy sentences and...
+              </p>
+              <div class="post-stats">
+                <span class="post-stat">0 views</span>
+                <span class="post-stat">0 comments</span>
+                <span class="post-stat like-count"
+                  >2 <i class="fa-solid fa-heart"></i
+                ></span>
+              </div>
+            </a>
+
+            <a href="./templetes/Tokyo.html" class="post-card">
+              <img
+                src="./Photos/podcast.avif"
+                alt="Podcasts"
+                class="post-image"
+              />
+              <div class="post-meta">Mar 23, 2023 · 1 min read</div>
+              <h3 class="post-title">
+                Best Podcasts to Listen to When Traveling
+              </h3>
+              <p class="post-excerpt">
+                Create a blog post subtitle that summarizes your post in a few
+                short, punchy sentences and...
+              </p>
+              <div class="post-stats">
+                <span class="post-stat">0 views</span>
+                <span class="post-stat">0 comments</span>
+                <span class="post-stat like-count"
+                  >1 <i class="fa-solid fa-heart"></i
+                ></span>
+              </div>
+            </a>
+          </div>
+
+          <div class="more-posts-container">
+            <a href="./templetes/myblog.html"
+              ><button class="more-posts-btn">More Posts</button></a
+            >
+          </div>
+        </div>
+
+        <div class="vertical-divider"></div>
+
+        <aside class="right-sidebar">
+          <div class="sidebar-section">
+            <h3 class="sidebar-title">ABOUT ME</h3>
+            <img
+              src="./Photos/portrait eliza.avif"
+              alt="About Me"
+              class="about-image"
+            />
+            <p class="about-text">
+              I'm a paragraph. Click here to add your own text and edit me. It's
+              easy. Just click "Edit Text" or double click me to add your own
+              content and make changes to the font. I'm a great place for you to
+              tell a story and let your users know a little more about you.
+            </p>
+            <a href="#top" class="read-more">Read More ></a>
+          </div>
+
+          <div class="sidebar-section">
+            <h3 class="sidebar-title">FOLLOW ME</h3>
+            <div class="follow-grid">
+              <a href="./templetes/photo.html" class="follow-item">
+                <img
+                  src="./Photos/landscape.jpg"
+                  alt="Gallery 1"
+                  class="follow-image"
+                />
+                <div class="follow-overlay">
+                  <div class="follow-overlay-text">
+                    #wix<br />#website<br />#freewebsit...
+                  </div>
+                </div>
+              </a>
+
+              <a href="./templetes/photo.html" class="follow-item">
+                <img
+                  src="./Photos/landscape2.jpg"
+                  alt="Gallery 2"
+                  class="follow-image"
+                />
+                <div class="follow-overlay">
+                  <div class="follow-overlay-text">
+                    #wix<br />#website<br />#freewebsit...
+                  </div>
+                </div>
+              </a>
+
+              <a href="./templetes/photo.html" class="follow-item">
+                <img
+                  src="./Photos/landscape3.jpg"
+                  alt="Gallery 3"
+                  class="follow-image"
+                />
+                <div class="follow-overlay">
+                  <div class="follow-overlay-text">
+                    #wix<br />#website<br />#freewebsit...
+                  </div>
+                </div>
+              </a>
+
+              <a href="./templetes/photo.html" class="follow-item">
+                <img
+                  src="./Photos/ladnscape4.jpg"
+                  alt="Gallery 4"
+                  class="follow-image"
+                />
+                <div class="follow-overlay">
+                  <div class="follow-overlay-text">
+                    #wix<br />#website<br />#freewebsit...
+                  </div>
+                </div>
+              </a>
+
+              <a href="./templetes/photo.html" class="follow-item">
+                <img
+                  src="./Photos/landscape5.jpg"
+                  alt="Gallery 5"
+                  class="follow-image"
+                />
+                <div class="follow-overlay">
+                  <div class="follow-overlay-text">
+                    #wix<br />#website<br />#freewebsit...
+                  </div>
+                </div>
+              </a>
+
+              <a href="./templetes/photo.html" class="follow-item">
+                <img
+                  src="./Photos/landscape6.jpg"
+                  alt="Gallery 6"
+                  class="follow-image"
+                />
+                <div class="follow-overlay">
+                  <div class="follow-overlay-text">
+                    #wix<br />#website<br />#freewebsit...
+                  </div>
+                </div>
+              </a>
+
+              <a href="./templetes/photo.html" class="follow-item">
+                <img
+                  src="./Photos/landscape7.jpg"
+                  alt="Gallery 7"
+                  class="follow-image"
+                />
+                <div class="follow-overlay">
+                  <div class="follow-overlay-text">
+                    #wix<br />#website<br />#freewebsit...
+                  </div>
+                </div>
+              </a>
+
+              <a href="./templetes/photo.html" class="follow-item">
+                <img
+                  src="./Photos/landscape8.jpg"
+                  alt="Gallery 8"
+                  class="follow-image"
+                />
+                <div class="follow-overlay">
+                  <div class="follow-overlay-text">
+                    #wix<br />#website<br />#freewebsit...
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="social-icons" style="margin-top: 30px">
+              <a href="https://www.facebook.com/"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a href="https://www.instagram.com/"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="https://x.com/"><i class="fa-brands fa-twitter"></i></a>
+              <a href="https://www.pinterest.com/"
+                ><i class="fa-brands fa-pinterest-p"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="sidebar-section">
+            <h3 class="sidebar-title">SUBSCRIBE</h3>
+            <form class="subscribe-form">
+              <input
+                type="email"
+                placeholder="Enter your email *"
+                class="subscribe-input"
+                required
+              />
+              <label class="subscribe-checkbox">
+                <input type="checkbox" required />
+                <span>Yes, subscribe me to your newsletter. *</span>
+              </label>
+              <button type="submit" class="subscribe-submit">Submit</button>
+            </form>
+          </div>
+
+          <div class="sidebar-section pick-section">
+            <h3 class="sidebar-title">MY PICK</h3>
+            <h4 style="margin-bottom: 10px; font-size: 16px">OF THE MONTH</h4>
+            <img
+              src="./Photos/Book.avif"
+              alt="Pick of the Month"
+              class="pick-image"
+            />
+            <p class="about-text">
+              I'm a paragraph. Click here to add your own text and edit me. It's
+              easy. Just click "Edit Text" or double click me to add your own
+              content and make changes to the font. I'm a great place for you to
+              tell a story and let your users know a little more about you.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer id="foot">
+      <div class="stick"></div>
+
+      <div class="contact">
+        <a href="#top" class="arrow">↑</a>
+        <h2>Drop Me a Line, Let Me Know What You Think</h2>
+
+        <form class="contacts">
+          <div class="names">
+            <div class="inputs">
+              <label>First Name *</label>
+              <input type="text" required />
+            </div>
+            <div class="inputs">
+              <label>Last Name *</label>
+              <input type="text" required />
+            </div>
+          </div>
+
+          <div class="inputs">
+            <label>Email *</label>
+            <input type="email" required />
+          </div>
+
+          <div class="inputs">
+            <label>Message...</label>
+            <textarea></textarea>
+          </div>
+
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+
+      <a href="#top" class="scroll-to-top">
+        <i class="fa-solid fa-arrow-up"></i>
+      </a>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../styles/common.css" />
+    <link rel="stylesheet" href="../styles/Login.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body>
+        <div id="top"></div>
+
+    <input type="checkbox" id="menu-toggle" />
+
+    <label for="menu-toggle" class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <div class="mobile-menu">
+      <label for="menu-toggle" class="close-menu">×</label>
+      <nav>
+        <ul>
+          <li><a href="../Index.html">Home</a></li>
+          <li><a href="../templetes/about.html">About</a></li>
+          <li><a href="../templetes/myblog.html">My Blog</a></li>
+          <li><a href="../Index.html#foot">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-icons">
+        <a href="https://www.facebook.com/"
+          ><i class="fa-brands fa-facebook-f"></i
+        ></a>
+        <a href="https://www.instagram.com/"
+          ><i class="fa-brands fa-instagram"></i
+        ></a>
+        <a href="https://x.com/"><i class="fa-brands fa-twitter"></i></a>
+        <a href="https://www.pinterest.com/"
+          ><i class="fa-brands fa-pinterest-p"></i
+        ></a>
+      </div>
+    </div>
+
+
+
+
+    <header id="#head">
+      <div class="ip">
+        <h3>EVERYTHING IS PERSONAL. INCLUDING THIS BLOG.</h3>
+        <a href="../Index.html"><h1>Train of Thought</h1></a>
+      </div>
+
+      <div class="diwn">
+        <nav>
+          <ul>
+            <li><a href="../Index.html">Home</a></li>
+            <li><a href="../templetes/about.html">About</a></li>
+            <li><a href="../templetes/myblog.html">My Blog</a></li>
+            <li><a href="../Index.html#foot">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="links">
+          <a href="../templetes/search.html"><div class="search"><i class="fa-solid fa-magnifying-glass"></i></div></a>
+
+          <div class="icons">
+            <a href="#"></a>
+            <a href="https://www.facebook.com/"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a href="https://www.instagram.com/"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a href="https://x.com/"><i class="fa-brands fa-twitter"></i></a>
+            <a href="https://www.pinterest.com/"
+              ><i class="fa-brands fa-pinterest-p"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+    <div class="container">
+        <h2 class="form-title">Create Your Account</h2>
+        <p class="form-subtitle">Join our community of writers and readers</p>
+
+        <form action="">
+            <label for="firstname">First Name</label>
+            <input type="text" id="firstname" name="firstname" required>
+
+            <label for="lastname">Last Name</label>
+            <input type="text" id="lastname" name="lastname">
+
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="dob" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required>
+
+            <div class="gender">
+                <label>Gender</label>
+                <div class="gender-options">
+                    <div class="gender-option">
+                        <input type="radio" name="gender" id="female" value="female">
+                        <label for="female">Female</label>
+                    </div>
+                    <div class="gender-option">
+                        <input type="radio" name="gender" id="male" value="male">
+                        <label for="male">Male</label>
+                    </div>
+                    <div class="gender-option">
+                        <input type="radio" name="gender" id="other" value="other">
+                        <label for="other">Other</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="agreement">
+                <input type="checkbox" id="agree" name="agree" required>
+                <label for="agree">I agree to the terms and conditions</label>
+            </div>
+
+            <button type="submit">Register</button>
+        </form>
+    </main>
+  </body>
+</html>
